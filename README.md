@@ -18,7 +18,7 @@
 
 [![Release](https://img.shields.io/github/v/release/NEWSfuturestudio/PDF-editor?include_prereleases&style=flat-square&color=orange&label=release)](https://github.com/NEWSfuturestudio/PDF-editor/releases)
 
-简体中文 | [English](README.en.md) · [完整文档（Wiki）](https://github.com/1ZJYQWQ/PDF-editor/wiki)
+简体中文 | [English](README.en.md) · [完整文档（Wiki）](https://github.com/NEWSfuturestudio/PDF-editor/wiki)
 
 </div>
 

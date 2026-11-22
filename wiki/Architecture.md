@@ -56,7 +56,7 @@ python server.py --browser  # 同时打开浏览器
 | `static/lang/*.js` | 界面词条 |
 
 更细的进程模型、数据模型、五个核心概念见仓库里的
-[`docs/ARCHITECTURE.md`](https://github.com/1ZJYQWQ/PDF-editor/blob/main/docs/ARCHITECTURE.md)。
+[`docs/ARCHITECTURE.md`](https://github.com/NEWSfuturestudio/PDF-editor/blob/main/docs/ARCHITECTURE.md)。
 
 ## 测试
 

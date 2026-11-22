@@ -42,4 +42,4 @@
 
 ---
 
-源码与发行包：<https://github.com/1ZJYQWQ/PDF-editor>
+源码与发行包：<https://github.com/NEWSfuturestudio/PDF-editor>

@@ -18,7 +18,7 @@ def run(args, cwd=None, check=True):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--repo", default="1ZJYQWQ/PDF-editor",
+    ap.add_argument("--repo", default="NEWSfuturestudio/PDF-editor",
                     metavar="OWNER/NAME", help="要推 wiki 的仓库")
     ap.add_argument("--dry-run", action="store_true",
                     help="只对比，不写不推")

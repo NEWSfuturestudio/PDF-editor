@@ -289,7 +289,7 @@ function buildShortcuts() {
   const foot = document.createElement('div');
   foot.className = 'sc-foot';
   const link = document.createElement('a');
-  link.href = 'https://github.com/1ZJYQWQ/PDF-editor/wiki/Shortcuts';
+  link.href = 'https://github.com/NEWSfuturestudio/PDF-editor/wiki/Shortcuts';
   link.target = '_blank';
   link.rel = 'noopener';
   link.textContent = t('在线文档');
